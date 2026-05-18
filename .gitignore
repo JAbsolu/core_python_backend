@@ -3,3 +3,17 @@
 *files
 *db
 *.DS_Store
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.env
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# OS
+.DS_Store

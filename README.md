@@ -1,6 +1,6 @@
 # A SIMPLE PROJECT LEARNING CORE SKILLS
 
-## TOOLS/TECHNOLOGIES USED IN THIS TUTORIAL
+### TOOLS/TECHNOLOGIES USED IN THIS TUTORIAL
 Python
 Pillow
 Langchain
@@ -10,4 +10,3 @@ OpenAI
 AWS S3
 Tavily
 fastapi
-# core_python_backend

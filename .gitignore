@@ -1,0 +1,5 @@
+*.venv
+*.env
+*files
+*db
+*.DS_Store

@@ -1,0 +1,11 @@
+# terraform/s3.tf
+resource "aws_s3_bucket" "uploads" {
+  bucket = "fastapi-upload-test"
+}
+
+resource "aws_s3_bucket_versioning" "uploads" {
+  bucket = aws_s3_bucket.uploads.id
+  versioning_configuration {
+    status = "Enabled"
+  }
+}

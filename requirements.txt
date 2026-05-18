@@ -1,0 +1,5 @@
+openai
+pillow
+fastapi[standard]
+deepagents
+tavily
